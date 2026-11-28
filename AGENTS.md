@@ -66,3 +66,7 @@ powershell -ExecutionPolicy Bypass -File deploy\windows\update.ps1  # console up
 | Skill | Use it when |
 | --- | --- |
 | [`.agents/skills/duosave-inbox/SKILL.md`](.agents/skills/duosave-inbox/SKILL.md) | Duolingo/Drops screenshots in a folder must be recognized and packed into a zip patch for the site; the folder is read-only |
+
+## Releases
+
+Do not edit versions, tags or release notes. CI releases on every push to `master`: minor bump, tag, GitHub Release. Just commit and push.
